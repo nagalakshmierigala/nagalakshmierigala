@@ -1,27 +1,35 @@
-# Welcome to My GitHub 👋
+# Hello, I'm Nagalakshmi Reddy Erigala! 👋
 
-## About Me
-I'm Nagalakshmi Reddy Erigala, an MSBA graduate student at The University of Texas at Dallas, specializing in Data Science. I'm passionate about using data to drive business decisions and innovation. With a solid foundation in Civil Engineering from NIT Karnataka and advanced skills in data analytics, I aim to bridge the gap between data and actionable insights.
+Welcome to my GitHub profile! I'm a Master's student specializing in Data Science at The University of Texas at Dallas, passionate about transforming data into actionable insights to drive business success and innovation.
 
-## Professional Journey
-- **Current Role**: Data Science Intern at Camping World, enhancing data science and machine learning skills.
-- **Past Experience**: Senior GIS Analyst at Skylark Drones, utilizing geospatial data for complex analyses.
-- **Education**: Pursuing MS in Business Analytics - Data Science at UT Dallas; B.Tech in Civil Engineering from NIT Karnataka.
+## 🎓 Education
+- **MS in Business Analytics – Data Science**, The University of Texas at Dallas, GPA: 3.71
+- **B.Tech in Civil Engineering**, National Institute of Technology Karnataka, Surathkal, India, GPA: 3.70
 
-## Skills and Expertise
-- **Languages**: Proficient in SQL, R, and Python.
-- **Tools**: Skilled in Snowflake, ESRI ArcGIS, Alteryx, PowerBI, and more.
-- **Interests**: Data Science, Business Intelligence, Project Management.
+## 💼 Professional Experience
+- **Data Science Intern**, Camping World, Chicago, IL
+  - Implemented a PowerBI feature enhancing report visibility by 40%.
+  - Led database migration and data integrity projects, improving data processing efficiency.
 
-## Projects
-- Developed a dynamic message scrolling feature in PowerBI for Camping World.
-- Led spatial data analysis projects at Skylark Drones, improving project delivery and customer satisfaction.
+- **Senior GIS Data Analyst**, Skylark Drones, Bangalore, India
+  - Drove the adoption of innovative drone technology, automating image preprocessing and enhancing project delivery by 35%.
+  - Managed over 100 projects, significantly boosting customer satisfaction and operational efficiency.
 
-## Career Aspirations
-Seeking opportunities in data science where I can apply my analytical skills to solve real-world problems and contribute to data-driven decision-making.
+## 🛠 Skills
+- **Languages & Tools**: Proficient in Python, R, SQL, and experienced with technologies like Snowflake, ESRI ArcGIS, and PowerBI.
+- **Frameworks & Methodologies**: Skilled in machine learning, data visualization, and statistical analysis.
 
-## Let's Connect!
+## 🌟 Key Projects
+- **SBA Loan Approval Analysis & Prediction**: Utilized machine learning to analyze loan approvals, achieving an F1 score of 89%.
+- **Driving Future Growth for FMCG Brand**: Applied data analytics to drive a 15% market share increase for an FMCG brand.
+
+## 📣 Leadership & Involvement
+- **Data Science Club, UT Dallas**: Organized events and workshops as an Event Officer.
+- **Infinity Lions Club, UT Dallas**: Led community service and fundraising initiatives.
+
+## 📬 Let's Connect!
+I'm actively seeking opportunities to apply my data science skills in challenging roles. Feel free to reach out for collaborations or opportunities.
 - **Email**: nagalakshmireddy9875@gmail.com
 - **LinkedIn**: [linkedin.com/in/nagalakshmi-reddy-erigala](https://www.linkedin.com/in/nagalakshmi-reddy-erigala/)
 
-I'm always open to discussing data science projects, career opportunities, or collaborations. Don't hesitate to reach out!
+Thank you for visiting my profile. Let's make data-driven decisions together!
