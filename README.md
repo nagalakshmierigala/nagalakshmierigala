@@ -7,13 +7,10 @@ Welcome to my GitHub profile! I'm a Master's student specializing in Data Scienc
 - **B.Tech in Civil Engineering**, National Institute of Technology Karnataka, Surathkal, India, GPA: 3.70
 
 ## 💼 Professional Experience
-- **Data Science Intern**, Camping World, Chicago, IL
-  - Implemented a PowerBI feature enhancing report visibility by 40%.
-  - Led database migration and data integrity projects, improving data processing efficiency.
+**Data Science Intern**, Camping World, Chicago, IL: Implemented a PowerBI feature enhancing report visibility by 40% and led database migration and data integrity projects, improving data processing efficiency.
 
-- **Senior GIS Data Analyst**, Skylark Drones, Bangalore, India
-  - Drove the adoption of innovative drone technology, automating image preprocessing and enhancing project delivery by 35%.
-  - Managed over 100 projects, significantly boosting customer satisfaction and operational efficiency.
+**Senior GIS Data Analyst**, Skylark Drones, Bangalore, India: Drove the adoption of innovative drone technology, automating image preprocessing and enhancing project delivery by 35%. Managed over 100 projects, significantly boosting customer satisfaction and operational efficiency.
+
 
 ## 🛠 Skills
 - **Languages & Tools**: Proficient in Python, R, SQL, and experienced with technologies like Snowflake, ESRI ArcGIS, and PowerBI.
