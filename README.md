@@ -1,124 +1,115 @@
 # Hi, I'm Nagalakshmi Reddy Erigala! 👋
 
-### Data Analyst | Analytics Engineering | Snowflake | AI & Generative AI
+### Data Analyst | Snowflake AI | Analytics Engineering | Generative AI
 
-I'm a Data Analyst passionate about building data-driven solutions that turn complex data into meaningful business insights. I enjoy working across data analytics, data modeling, cloud data platforms, and AI-powered analytics.
+I'm a Data Analyst with 7+ years of analytics experience, specializing in Snowflake, SQL, AI-powered conversational analytics, and semantic-layer design.
 
-Currently, I'm working at **Camping World**, where I focus on developing analytics solutions, building data models, and exploring AI capabilities using Snowflake Cortex Analyst and Cortex Agents to make data more accessible and actionable for business users.
+Currently at **Camping World**, I build AI-powered analytics solutions using Snowflake Cortex Analyst and Cortex Agents, enabling business users to explore governed enterprise data through natural language.
 
-I'm continuously expanding my skills in analytics engineering, cloud technologies, and applied AI.
-
----
+I enjoy working at the intersection of data analytics, analytics engineering, and applied AI — turning complex business data into accessible, scalable, and actionable insights.
 
 ## 💼 Professional Experience
 
-### Data Analyst | Camping World
+### Data Analyst | Camping World (FreedomRoads LLC)
 *June 2024 – Present*
 
-- Develop and maintain analytical solutions using SQL, Snowflake, and Power BI to support business reporting and decision-making.
-- Contribute to data migration and modernization initiatives, including transitioning data from SQL Server to Snowflake.
-- Work with Snowflake semantic views and data modeling to organize business data for analytical consumption.
-- Explore and develop AI-powered analytics solutions using **Snowflake Cortex Analyst and Cortex Agents**.
-- Focus on enabling natural-language access to enterprise data and making analytics more accessible to business users.
-- Collaborate with business stakeholders to translate analytical requirements into scalable data solutions.
+- Owned an enterprise conversational analytics solution using Snowflake Cortex Analyst and Cortex Agents, from requirements gathering through pilot and rollout.
+- Designed 6 domain-specific semantic views with business context and configured a centralized Cortex Agent.
+- Reduced business users' data-gathering time from approximately 2 hours to under 5 minutes through natural-language analytics.
+- Achieved a 70% usefulness rating among 138 pilot users.
+- Reduced solution costs by 20% through semantic-view context optimization and systematic answer validation.
+- Automated monthly executive usage reporting using Claude.
+- Built GitHub CI/CD pipelines to standardize deployment of Cortex Agents and semantic views.
+- Developed Snowflake SQL queries, dbt models, analytical views, and data models supporting sales, service, customer, and marketing analytics.
+- Applied clustering techniques to technician performance data to identify skill gaps and support workforce development.
+- Supported data migration, source-to-target validation, and GCP file ingestion initiatives.
 
-### Senior GIS Data Analyst | Skylark Drones
+### Data Science Intern | Camping World
+*June 2023 – May 2024*
+
+- Increased stakeholder engagement by 48% through Power BI dashboard enhancements and SharePoint integration.
+- Maintained 98% data integrity through cross-platform validation.
+- Supported migration of marketing data into Snowflake using SQL and dbt.
+- Analyzed employee turnover patterns and feedback to support retention improvements.
+
+### Senior Analyst | Skylark Drones
 *May 2018 – April 2022 | Bangalore, India*
 
-- Led geospatial data analysis initiatives using drone technology and GIS tools.
-- Managed and delivered 100+ spatial analysis projects across different business use cases.
-- Automated analytical workflows, reducing project turnaround time by approximately 35%.
-- Worked with large spatial datasets to generate actionable insights and improve operational efficiency.
-
----
+- Achieved 98% accuracy in GIS-based volume estimation for mining-site analysis.
+- Delivered 100+ spatial analysis projects on time.
+- Improved customer satisfaction from 65% to 90% through employee training initiatives.
+- Documented process improvements that reduced operational redundancy by 35%.
 
 ## 🛠️ Technical Skills
 
-**Programming & Query Languages**
-- SQL
-- Python
-- R
+**Data & Cloud Platforms**
+- Snowflake, BigQuery, GCP, SQL
+- dbt, ETL/ELT, Data Warehousing
+- Data Modeling, Semantic Layers, Data Migration
 
-**Data Platforms & Cloud Technologies**
-- Snowflake
+**AI & Generative AI**
 - Snowflake Cortex Analyst
 - Snowflake Cortex Agents
-- AWS / GCP fundamentals
-
-**Analytics & Business Intelligence**
-- Power BI
-- Microsoft Excel
-- Power Query
-- Data Visualization
-- Business Intelligence
-
-**Data Engineering & Modeling**
-- dbt
-- ETL / ELT Concepts
-- Data Warehousing
-- Data Modeling
-- Semantic Views
-- SQL Optimization
-
-**AI & Machine Learning**
-- Generative AI
-- AI-powered Analytics
+- Conversational Analytics
+- AI Agents & Agentic Workflows
+- Claude, LLM Model Selection
 - Natural Language to SQL
-- Machine Learning Fundamentals
-- Anomaly Detection
 
-**Development Tools**
-- Python
-- Jupyter Notebook
-- Git & GitHub
-- MongoDB
+**Programming**
+- Python (Pandas, NumPy)
+- R, SQL
+- Git, GitHub, CI/CD
+- Spark, Scala
 
----
+**Business Intelligence**
+- Power BI, DAX, Power Query
+- Tableau, Excel, Alteryx
+
+**Analytics & Statistics**
+- Machine Learning
+- Clustering & Anomaly Detection
+- Hypothesis Testing, A/B Testing
+- Statistical Modeling
+- Root-Cause Analysis
 
 ## 🚀 Featured Projects
 
-### 1. AI-Powered Analytics with Snowflake Cortex
-Exploring AI-driven analytics using Snowflake Cortex Analyst and Cortex Agents, semantic views, and natural-language querying to make enterprise data more accessible.
+### 1. Snowflake Cortex – Conversational Analytics
+Enterprise conversational analytics using Cortex Analyst, Cortex Agents, semantic views, and natural-language querying.
 
-### 2. Fraud Detection & Anomaly Detection
-Exploring machine learning approaches for identifying suspicious financial transactions using anomaly detection techniques, including Isolation Forest.
+### 2. Financial Fraud Detection & Anomaly Detection
+Exploring anomaly detection techniques for financial transactions using Python and Isolation Forest to identify potentially suspicious activity.
 
 ### 3. SBA Loan Approval Analysis & Prediction
 Applied machine learning techniques to analyze loan approval patterns and build predictive models, achieving an F1 score of 89%.
 
-### 4. Driving Future Growth for an FMCG Brand
-Used data analytics and business insights to identify growth opportunities and support market share improvement.
-
----
+### 4. FMCG Market Growth Analytics
+Applied data analytics to identify business growth opportunities and support market-share improvement.
 
 ## 🎓 Education
 
-**Master of Science – Business Analytics (Data Science)**  
-The University of Texas at Dallas
+**The University of Texas at Dallas**
+- Master of Science, Business Analytics – Data Science
+- May 2024
 
-**Bachelor of Technology – Civil Engineering**  
-National Institute of Technology Karnataka, Surathkal, India
+**National Institute of Technology Karnataka**
+- Bachelor of Technology
+- May 2018
 
----
+## 🏆 Certifications
 
-## 🌱 Currently Learning & Exploring
+- HackerRank SQL (Advanced)
+- Microsoft Power BI Data Analyst
+- Alteryx Designer Core
 
-- Advanced SQL and query optimization
-- Analytics Engineering and dbt
-- Snowflake AI and Generative AI capabilities
-- Data engineering and cloud architecture
-- Building practical AI-powered data applications
-- Machine learning and anomaly detection
+## 🌱 Currently Exploring
 
----
+- Advanced Snowflake AI capabilities
+- AI agents and enterprise conversational analytics
+- Analytics engineering and advanced dbt
+- Cloud data architecture
+- Python-based machine learning applications
 
 ## 📫 Let's Connect!
 
-I'm always interested in connecting with people working in Data Analytics, Analytics Engineering, Data Engineering, and AI.
-
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/nagalakshmi-reddy-erigala/)
-- **Email:** nagalakshmireddy9875@gmail.com
-
----
-
-⭐ Thanks for visiting my GitHub profile! Let's build something meaningful with data and AI.
+- **LinkedIn:** [Nagalakshmi Reddy Erigala](https://www.linkedin.com/in/nagalakshmi
